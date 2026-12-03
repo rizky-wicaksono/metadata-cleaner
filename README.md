@@ -6,6 +6,17 @@ Live at **[rizky-wicaksono.github.io/metadata-cleaner](https://rizky-wicaksono.g
 
 Built by [Rizky Wicaksono](https://rizky-wicaksono.github.io) as part of a public experiment in *public relations engineering*. Press releases, press kits and drafts go to journalists and clients all day, and the file often says more than the page: who wrote it, which client it was for, what legal deleted, and what the agency said in a comment.
 
+Part of the **[PR Engineer Toolkit](https://github.com/rizky-wicaksono/pr-engineer-tools)**: small, free tools for the repetitive parts of public relations work.
+
+![Metadata Cleaner screenshot](docs/screenshot.png)
+
+## The PR problem it solves
+
+A press release or press kit usually passes through several people before it goes out: the agency writer, the account lead, the client, legal. The Word or PDF file keeps a record of that. Journalists who open *File → Properties* can see the writer's name, the agency, an old client the template came from, comments like "client wants this softened", and tracked changes showing what legal deleted.
+
+This tool shows that hidden information and removes it, in the browser, before the file is sent.
+
+
 ---
 
 ## What it does
@@ -47,6 +58,10 @@ licenses/       Manrope (OFL) and pdf-lib (MIT) licenses
 
 ZIP reading and writing use the browser's built-in `DecompressionStream` / `CompressionStream` (`deflate-raw`), so it needs a browser from 2023 or later.
 
-The folder is copied as-is into the site by `_src/build.py` (see `STATIC` in `_src/data.py`), so it is served at `/metadata-cleaner/`. To try it locally, run a web server from the repository root, for example `python3 -m http.server`, and open `http://localhost:8000/metadata-cleaner/`.
+This repository is served as-is by GitHub Pages at `rizky-wicaksono.github.io/metadata-cleaner/`. There is no build step. To try it locally, run `python3 -m http.server` in this folder and open `http://localhost:8000/`.
 
 More tools: **[rizky-wicaksono.github.io/tools](https://rizky-wicaksono.github.io/tools/)**
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). Third-party fonts and libraries keep their own licenses, listed in `licenses/`.
