@@ -10,7 +10,7 @@ Built by [Rizky Wicaksono](https://rizky-wicaksono.github.io) as part of a publi
 
 Part of the **[PR Engineer Toolkit](https://github.com/rizky-wicaksono/pr-engineer-tools)**: small, free tools for the repetitive parts of public relations work.
 
-![Metadata Cleaner screenshot](docs/screenshot.png)
+![Scrubo (Metadata Cleaner) screenshot](docs/screenshot.png)
 
 ## The PR problem it solves
 
