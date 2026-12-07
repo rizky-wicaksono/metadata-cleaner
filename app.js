@@ -11,7 +11,7 @@
   const U = {
     en: {
       skip: "Skip to the tool", navTools: "Tools", navWork: "Work", navGuides: "PR Guides", navContact: "Contact", crumb: "← All tools",
-      h1: "Metadata Cleaner",
+      h1: "Scrubo (Metadata Cleaner)",
       lead: "Before a press release, press kit or draft leaves your hands, see the names, comments and tracked changes hidden inside it, and remove them. Works with PDF and Word (.docx).",
       trust1: "Free, no sign-up", trust2: "PDF and Word (.docx)", trust3: "Files never leave your browser",
       sPick: "Choose files", dropBig: "Drop PDF or Word files here", dropSmall: "or click to choose. You can pick several at once.",
@@ -31,9 +31,9 @@
       priv2: "What it cannot see: words on the page itself, such as a client name in a header or footer, hidden (white or very small) text, and data inside PNG images or embedded charts. Old .doc files, Excel, PowerPoint and password-protected files are not supported.",
       priv3: "Always open the cleaned file and read it before you send it. If changes were accepted, check that the text says what you mean.",
       guideLead: "Why does this matter in PR? Read what a press release can say about you without a single visible word:", guideLink: "read the guide",
-      foot: "Metadata Cleaner is made by Rizky Wicaksono, public relations engineer. Free to use. Your files never leave this browser.",
+      foot: "Scrubo (Metadata Cleaner) is made by Rizky Wicaksono, public relations engineer. Free to use. Your files never leave this browser.",
       footTools: "All tools", footHome: "Portfolio", footSrc: "Source on GitHub",
-      title: "Remove metadata from PDF and Word files: free, nothing uploaded",
+      title: "Scrubo (Metadata Cleaner): remove metadata from PDF and Word files, free",
       // results
       reading: "Reading the file…", cleaning: "Cleaning…",
       thWhat: "Hidden information", thBefore: "In your file", thAfter: "Cleaned copy",
@@ -74,7 +74,7 @@
     },
     id: {
       skip: "Langsung ke alat", navTools: "Tools", navWork: "Karya", navGuides: "Panduan PR", navContact: "Kontak", crumb: "← Semua tools",
-      h1: "Pembersih Metadata",
+      h1: "Scrubo (Pembersih Metadata)",
       lead: "Sebelum siaran pers, press kit, atau draf keluar dari tangan Anda, lihat nama, komentar, dan lacak perubahan yang tersembunyi di dalamnya, lalu hapus. Untuk PDF dan Word (.docx).",
       trust1: "Gratis, tanpa daftar", trust2: "PDF dan Word (.docx)", trust3: "File tidak keluar dari browser",
       sPick: "Pilih file", dropBig: "Taruh file PDF atau Word di sini", dropSmall: "atau klik untuk memilih. Bisa beberapa sekaligus.",
@@ -94,9 +94,9 @@
       priv2: "Yang tidak bisa dilihat: kata-kata di halaman itu sendiri, misalnya nama klien di header atau footer, teks tersembunyi (putih atau sangat kecil), dan data di dalam gambar PNG atau grafik. File .doc lama, Excel, PowerPoint, dan file berkata sandi belum didukung.",
       priv3: "Selalu buka dan baca file hasil sebelum dikirim. Kalau perubahan diterima, pastikan teksnya sesuai maksud Anda.",
       guideLead: "Kenapa ini penting dalam PR? Baca apa yang bisa dibocorkan siaran pers tanpa satu kata pun yang terlihat:", guideLink: "baca panduannya",
-      foot: "Pembersih Metadata dibuat oleh Rizky Wicaksono, public relations engineer. Gratis. File Anda tidak pernah keluar dari browser ini.",
+      foot: "Scrubo (Pembersih Metadata) dibuat oleh Rizky Wicaksono, public relations engineer. Gratis. File Anda tidak pernah keluar dari browser ini.",
       footTools: "Semua tools", footHome: "Portofolio", footSrc: "Kode sumber di GitHub",
-      title: "Hapus metadata dari file PDF dan Word: gratis, tidak diunggah",
+      title: "Scrubo (Pembersih Metadata): hapus metadata PDF dan Word, gratis",
       reading: "Membaca file…", cleaning: "Membersihkan…",
       thWhat: "Informasi tersembunyi", thBefore: "Di file Anda", thAfter: "Salinan bersih",
       gProps: "Properti dokumen", gReview: "Komentar dan perubahan", gTrace: "Jejak lain",
