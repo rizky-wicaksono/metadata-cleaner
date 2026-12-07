@@ -1,4 +1,6 @@
-# Metadata Cleaner
+# Scrubo (Metadata Cleaner)
+
+Scrubo is the new name of Metadata Cleaner: the tool names now end in "o", after Wicaksono. The address stays the same.
 
 **See and remove the hidden information in PDF and Word (.docx) files: author and company names, comments, tracked changes, dates, template paths, photo location data and earlier saved versions. Free, no sign-up, and nothing leaves your computer.**
 
